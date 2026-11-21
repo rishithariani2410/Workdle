@@ -10,7 +10,10 @@ Pinpoint, Patches, Zip, Wend) and shows leaderboards/trends.
 - `scripts/update_scores.py` — parses a WhatsApp export into `src/data.json` (implements the methodology below).
 - `src/index.js` — mounts `<App />`.
 - `public/index.html` — HTML shell.
-- Deployed on Vercel; pushing to `main` auto-redeploys in ~60s.
+- Deployed on Vercel (project `workdle`, https://workdle-leaderboard.vercel.app); pushing to `main` auto-redeploys in ~60s.
+- Public URL: **https://kiplabs.co/workdle**. The kiplabs.co site (repo `rishithariani2410/Home`, `vercel.json`) proxies
+  `/workdle` to this project. That's why `package.json` has `"homepage": "/workdle"` and `vercel.json` here rewrites
+  `/workdle/*` to the build: keep both, or assets will 404 on kiplabs.co.
 
 ## When the user shares a WhatsApp `.txt` chat export
 
