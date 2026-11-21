@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/workdle", "destination": "/index.html" },
+    { "source": "/workdle/:path*", "destination": "/:path*" }
+  ]
+}
